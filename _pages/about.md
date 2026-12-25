@@ -15,8 +15,8 @@ I received my Ph.D. from UCLA in 2016, supervised by [Ciprian Manolescu](https:/
 
 Here are a [CV](../assets/CV2612.pdf) a [research statement](../assets/RS2610.pdf) and a [publication list](../assets/PL2612.pdf).
 
-I am an orgizer of the online seminar series East Asian Seminar [East Asian Seminar
-on Topology (EAST)](https://eastasiantopology.github.io/EAST/). A particular goal is to support early-career topologists based in East Asia, especially graduate students, by giving them opportunities to present their work to an international audience, interact with experts, and connect with potential mentors and collaborators as they prepare for the next stages of their academic careers. 
+I am an organizer of the online seminar series East Asian Seminar [East Asian Seminar
+on Topology (EAST)](https://eastasiantopology.github.io/EAST/). 
 
 
 Updates:
