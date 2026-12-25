@@ -15,7 +15,7 @@ I received my Ph.D. from UCLA in 2016, supervised by [Ciprian Manolescu](https:/
 
 Here are a [CV](../assets/CV2612.pdf) a [research statement](../assets/RS2610.pdf) and a [publication list](../assets/PL2612.pdf).
 
-I am an organizer of the online seminar series East Asian Seminar [East Asian Seminar
+I am an co-organizer of the online seminar series [East Asian Seminar
 on Topology (EAST)](https://eastasiantopology.github.io/EAST/). 
 
 
